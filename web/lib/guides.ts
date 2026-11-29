@@ -19,6 +19,15 @@ export type Guide = {
 /** Newest first. Each body lives in content/guides/{slug}.html, without the H1. */
 export const GUIDES: Guide[] = [
   {
+    slug: "how-to-get-a-job-at-toronto-community-housing",
+    title: "How to Get a Job at Toronto Community Housing (TCHC): Hiring Steps, Pay and Unions",
+    seoTitle: "How to Get a Job at TCHC: Hiring Steps, Pay and Unions",
+    description:
+      "How Toronto Community Housing hires: phone and panel interviews, tests, references, union pay ranges, the OMERS pension and special constable jobs.",
+    published: "2026-11-29",
+    updated: "2026-11-29",
+  },
+  {
     slug: "how-to-become-a-bylaw-enforcement-officer-ontario",
     title: "How to Become a By-law Enforcement Officer in Ontario: Training, Pay and Hiring Steps",
     seoTitle: "How to Become a By-law Officer in Ontario: Training and Pay",
