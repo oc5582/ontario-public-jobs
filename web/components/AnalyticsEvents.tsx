@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { installAnalyticsQueue } from "@/lib/analytics-queue";
 import { trackMeta } from "@/lib/meta-pixel";
+import type { PaywallPlace } from "@/lib/paywall";
 import { paywallPage } from "@/lib/paywall-page";
 
 export function trackEvent(name: string, properties?: Record<string, string>): void {
@@ -25,6 +26,29 @@ export function PaywallView() {
     trackEvent("paywall_view", { page: paywallPage(pathname) });
   }, [pathname]);
   return null;
+}
+
+/**
+ * Membership-card link. The click event records the card (`page`) and the href (`destination`),
+ * so a pricing click and a quiz click stay distinct. Same queue as the other custom events.
+ * It does not block navigation.
+ */
+export function MembershipCtaLink({
+  href,
+  page,
+  className,
+  children,
+}: {
+  href: "/pricing/" | "/start/";
+  page: PaywallPlace;
+  className?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <a className={className} href={href} onClick={() => trackEvent("membership_cta_click", { page, destination: href })}>
+      {children}
+    </a>
+  );
 }
 
 export function PricingView() {

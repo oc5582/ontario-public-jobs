@@ -1,6 +1,7 @@
-import { PaywallView } from "@/components/AnalyticsEvents";
+import { MembershipCtaLink, PaywallView } from "@/components/AnalyticsEvents";
 import { closingLabel, pillLabel } from "@/lib/format";
 import { paywallDetail, type PaywallPlace, type PaywallPreview } from "@/lib/paywall";
+import { cheapestPricingPlan, pricingBilled } from "@/lib/site";
 
 export function UnlockCard({
   total,
@@ -33,8 +34,8 @@ export function UnlockCard({
       })
     : `This list shows the newest ${shown} of ${total.toLocaleString("en-CA")}. The rest of the filtered list is part of a membership.`;
   const teasers = (preview?.teasers || []).slice(0, Math.min(5, remaining));
-  const membershipHref = place === "home" ? "/start/" : "/pricing/";
-  const membershipLabel = place === "home" ? "Continue" : "See membership";
+  const starting = cheapestPricingPlan();
+  const startingBilled = pricingBilled(starting.id).text;
 
   return (
     <>
@@ -81,12 +82,23 @@ export function UnlockCard({
         <p>
           {detail} Apply stays free on every job page.
         </p>
+        <p className="unlock-price">
+          From <span className="unlock-price-amount">{starting.perMonth}/mo</span>, {startingBilled}. Prices in
+          Canadian dollars, plus GST/HST.
+        </p>
         <p className="unlock-actions">
-          <a className="apply-btn" href={membershipHref}>
-            {membershipLabel}
-          </a>
+          <MembershipCtaLink className="apply-btn" href="/pricing/" page={place}>
+            See membership
+          </MembershipCtaLink>
           <a href="/login/">Sign in</a>
         </p>
+        {place === "home" ? (
+          <p className="unlock-alt">
+            <MembershipCtaLink href="/start/" page={place}>
+              Or answer a few questions first
+            </MembershipCtaLink>
+          </p>
+        ) : null}
       </section>
     </>
   );

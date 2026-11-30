@@ -2064,9 +2064,24 @@ a.apply-btn.secondary:visited,
   margin: 0;
 }
 
+.unlock-price-amount {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 .unlock-actions a:not(.apply-btn) {
   color: var(--civic);
   font-weight: 600;
+}
+
+.unlock p.unlock-alt {
+  margin-bottom: 0;
+  font-size: 0.9375rem;
+}
+
+.unlock-alt a {
+  color: var(--civic);
+  font-weight: 400;
 }
 
 .similar-jobs {

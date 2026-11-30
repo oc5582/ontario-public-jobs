@@ -205,8 +205,10 @@ export function PrivacyDocument() {
       <p>
         We use Vercel Web Analytics. It does not set a cookie. It records page views and these events: signup (first
         sign-in, and whether it was email or Google), paywall_view (which page showed the membership card),
-        pricing_view, checkout_start (which plan), purchase (which plan), match_email (an email was entered for a free
-        match, and whether the alert box was checked), match_run (no account, free account or membership),
+        membership_cta_click (which page the membership card was on, and whether that click went to pricing
+        or the short quiz), pricing_view, checkout_start (which plan), purchase (which plan), match_email (an
+        email was entered for a free match, and whether the alert box was checked), match_run (no account, free
+        account or membership),
         mark_applied (whether a member marked a job applied or undid it), job_apply_click (the employer and the
         job when someone opens the employer site to apply, and whether that button was at the top or the bottom of
         the job page), job_alert_signup (a weekly email signup from a job page, and which employer),

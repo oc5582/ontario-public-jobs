@@ -88,6 +88,23 @@ export function pricingPlanFromQuery(value: string | null | undefined): PlanId {
   return "quarter";
 }
 
+/** Numeric per-month figure shown on the pricing cards, such as "$4.92". */
+function perMonthValue(perMonth: string): number {
+  const match = /^\$(\d+\.\d{2})$/.exec(perMonth);
+  if (!match) throw new Error(`Unexpected per-month price ${perMonth}`);
+  return Number(match[1]);
+}
+
+/**
+ * The plan with the lowest per-month price on /pricing.
+ * That is the yearly plan today. It is not the smallest charge (monthly is).
+ */
+export function cheapestPricingPlan() {
+  return pricingPlans().reduce((best, plan) =>
+    perMonthValue(plan.perMonth) < perMonthValue(best.perMonth) ? plan : best,
+  );
+}
+
 /** Line under the big per-month price. Savings is null on the monthly plan. */
 export function pricingBilled(id: PlanId): { text: string; savings: string | null } {
   const plan = PLANS.find((item) => item.id === id);
