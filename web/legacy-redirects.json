@@ -24,10 +24,6 @@
     "to": "/jobs/canada-infrastructure-bank/analyst-investments/"
   },
   {
-    "from": "/jobs/cib-vice-president-enterprise-legal.html",
-    "to": "/jobs/canada-infrastructure-bank/vice-president-enterprise-legal/"
-  },
-  {
     "from": "/jobs/cppib-director-security-operations-information-and-corporate-security.html",
     "to": "/jobs/canada-pension-plan-investment-board-cppib/director-security-operations-information-corporate-security/"
   },
@@ -46,10 +42,6 @@
   {
     "from": "/jobs/cppib-managing-director-technology-architecture-and-governance.html",
     "to": "/jobs/canada-pension-plan-investment-board-cppib/managing-director-technology-architecture-governance/"
-  },
-  {
-    "from": "/jobs/cppib-senior-analyst-tfm-risk-and-total-fund-management-technology.html",
-    "to": "/jobs/canada-pension-plan-investment-board-cppib/senior-business-analyst-tfm-risk-total-fund-management-technology/"
   },
   {
     "from": "/jobs/cppib-senior-engineer-data-enablement-data-platforms.html",
@@ -76,10 +68,6 @@
     "to": "/jobs/metrolinx/310t-mechanic-streetsville-various-shifts-44-04-hourly-pool/"
   },
   {
-    "from": "/jobs/metrolinx-rail-traffic-controller-talent-pool.html",
-    "to": "/jobs/metrolinx/rail-traffic-controller-talent-pool/"
-  },
-  {
     "from": "/jobs/oci-director-strategic-partnerships.html",
     "to": "/jobs/ontario-centre-of-innovation/director-strategic-partnerships/"
   },
@@ -94,10 +82,6 @@
   {
     "from": "/jobs/ocs-data-governance-specialist.html",
     "to": "/jobs/ontario-cannabis-retail-corporation-ontario-cannabis-store/data-governance-specialist/"
-  },
-  {
-    "from": "/jobs/ocs-senior-manager-project-management.html",
-    "to": "/jobs/ontario-cannabis-retail-corporation-ontario-cannabis-store/senior-manager-project-management/"
   },
   {
     "from": "/jobs/pho-medical-laboratory-technologist-1.html",
@@ -126,10 +110,6 @@
   {
     "from": "/jobs/toronto-hydro-engineer-toronto-on-ca.html",
     "to": "/jobs/toronto-hydro-corporation/engineer-toronto-on-ca-574239717/"
-  },
-  {
-    "from": "/jobs/toronto-hydro-hr-business-partner-contract-up-to-14-months-toronto-on-ca.html",
-    "to": "/jobs/toronto-hydro-corporation/hr-business-partner-contract-up-to-14-months-toronto-on-ca/"
   },
   {
     "from": "/jobs/tpa-maintenance-grade-2-nights.html",
@@ -188,10 +168,6 @@
     "to": "/jobs/public-health-ontario-ontario-agency-for-health-protection-and-promotion/medical-laboratory-technologist-1/"
   },
   {
-    "from": "/jobs/workday-cxs-senior-analyst-tfm-risk-total-fund-management-technology.html",
-    "to": "/jobs/canada-pension-plan-investment-board-cppib/senior-business-analyst-tfm-risk-total-fund-management-technology/"
-  },
-  {
     "from": "/jobs/workday-cxs-senior-engineer-data-enablement-data-platforms.html",
     "to": "/jobs/canada-pension-plan-investment-board-cppib/senior-engineer-data-enablement-data-platforms/"
   },
@@ -228,10 +204,6 @@
     "to": "/jobs/toronto-hydro-corporation/fleet-mechanic-toronto-on-ca/"
   },
   {
-    "from": "/toronto-hydro-hr-business-partner-contract-up-to-14-months-toronto-on-ca.html",
-    "to": "/jobs/toronto-hydro-corporation/hr-business-partner-contract-up-to-14-months-toronto-on-ca/"
-  },
-  {
     "from": "/toronto-hydro-two-2-engineer-toronto-on-ca.html",
     "to": "/jobs/toronto-hydro-corporation/two-2-engineer-toronto-on-ca/"
   },
@@ -250,6 +222,10 @@
   {
     "from": "/tssa-inspector-fuels.html",
     "to": "/jobs/technical-standards-and-safety-authority-tssa/inspector-fuels/"
+  },
+  {
+    "from": "/ttc-revenue-equipment-attendant.html",
+    "to": "/jobs/toronto-transit-commission/revenue-equipment-attendant/"
   },
   {
     "from": "/tvo-manager-major-gifts.html",
