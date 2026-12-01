@@ -19,6 +19,15 @@ export type Guide = {
 /** Newest first. Each body lives in content/guides/{slug}.html, without the H1. */
 export const GUIDES: Guide[] = [
   {
+    slug: "omers-pension-explained",
+    title: "The OMERS Pension Explained for New Municipal Employees",
+    seoTitle: "OMERS Pension Explained: A Guide for New Employees",
+    description:
+      "How the OMERS pension works if you start a GTA municipal job: who joins, 2026 and 2027 contribution rates, the pension formula, and your options if you leave.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+  },
+  {
     slug: "how-to-get-a-job-at-toronto-community-housing",
     title: "How to Get a Job at Toronto Community Housing (TCHC): Hiring Steps, Pay and Unions",
     seoTitle: "How to Get a Job at TCHC: Hiring Steps, Pay and Unions",
