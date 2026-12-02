@@ -19,6 +19,15 @@ export type Guide = {
 /** Newest first. Each body lives in content/guides/{slug}.html, without the H1. */
 export const GUIDES: Guide[] = [
   {
+    slug: "gta-public-sector-jobs-report-december-2026",
+    title: "GTA Public-Sector Jobs Report, December 2026",
+    seoTitle: "GTA Public-Sector Jobs Report: December 2026",
+    description:
+      "Open jobs at Toronto and GTA public employers on December 1, 2026: which kinds of employers have the most openings, what they pay, and what changed.",
+    published: "2026-12-02",
+    updated: "2026-12-02",
+  },
+  {
     slug: "omers-pension-explained",
     title: "The OMERS Pension Explained for New Municipal Employees",
     seoTitle: "OMERS Pension Explained: A Guide for New Employees",
