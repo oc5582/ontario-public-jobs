@@ -19,6 +19,15 @@ export type Guide = {
 /** Newest first. Each body lives in content/guides/{slug}.html, without the H1. */
 export const GUIDES: Guide[] = [
   {
+    slug: "how-to-become-a-nuclear-operator-at-opg",
+    title: "How to Become a Nuclear Operator at OPG: Training, Requirements and Hiring Steps",
+    seoTitle: "How to Become a Nuclear Operator at OPG: Training and Steps",
+    description:
+      "How OPG's Nuclear Operator In-Training program works: education OPG asks for, the tests and interviews, shift work, and the CNSC rules for control room jobs.",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+  },
+  {
     slug: "gta-public-sector-jobs-report-december-2026",
     title: "GTA Public-Sector Jobs Report, December 2026",
     seoTitle: "GTA Public-Sector Jobs Report: December 2026",
