@@ -24,10 +24,6 @@
     "to": "/jobs/canada-infrastructure-bank/analyst-investments/"
   },
   {
-    "from": "/jobs/cppib-director-security-operations-information-and-corporate-security.html",
-    "to": "/jobs/canada-pension-plan-investment-board-cppib/director-security-operations-information-corporate-security/"
-  },
-  {
     "from": "/jobs/cppib-lead-engineer-data-enablement-data-platforms.html",
     "to": "/jobs/canada-pension-plan-investment-board-cppib/lead-engineer-data-enablement-data-platforms-jr00354/"
   },
@@ -109,7 +105,7 @@
   },
   {
     "from": "/jobs/toronto-hydro-engineer-toronto-on-ca.html",
-    "to": "/jobs/toronto-hydro-corporation/engineer-toronto-on-ca-574239717/"
+    "to": "/jobs/toronto-hydro-corporation/engineer-toronto-on-ca/"
   },
   {
     "from": "/jobs/tpa-maintenance-grade-2-nights.html",
@@ -142,10 +138,6 @@
   {
     "from": "/jobs/workday-cxs-brand-ambassador-radio-canada-on-call-french-services.html",
     "to": "/jobs/canadian-broadcasting-corporation-cbc-radio-canada/brand-ambassador-radio-canada-on-call-french-services/"
-  },
-  {
-    "from": "/jobs/workday-cxs-director-security-operations-information-corporate-security.html",
-    "to": "/jobs/canada-pension-plan-investment-board-cppib/director-security-operations-information-corporate-security/"
   },
   {
     "from": "/jobs/workday-cxs-lead-engineer-data-enablement-data-platforms.html",
@@ -197,11 +189,15 @@
   },
   {
     "from": "/toronto-hydro-engineer-toronto-on-ca.html",
-    "to": "/jobs/toronto-hydro-corporation/engineer-toronto-on-ca-574239717/"
+    "to": "/jobs/toronto-hydro-corporation/engineer-toronto-on-ca/"
   },
   {
     "from": "/toronto-hydro-fleet-mechanic-toronto-on-ca.html",
     "to": "/jobs/toronto-hydro-corporation/fleet-mechanic-toronto-on-ca/"
+  },
+  {
+    "from": "/toronto-hydro-lead-executive-communications-and-speechwriting-toronto-on-ca.html",
+    "to": "/jobs/toronto-hydro-corporation/lead-executive-communications-and-speechwriting-toronto-on-ca/"
   },
   {
     "from": "/toronto-zoo-painter-grade-1.html",
@@ -216,6 +212,10 @@
     "to": "/jobs/toronto-parking-authority/specialist-sales-and-partnerships/"
   },
   {
+    "from": "/trca-custodian.html",
+    "to": "/jobs/toronto-and-region-conservation-authority/custodian/"
+  },
+  {
     "from": "/tssa-inspector-fuels.html",
     "to": "/jobs/technical-standards-and-safety-authority-tssa/inspector-fuels/"
   },
@@ -224,7 +224,15 @@
     "to": "/jobs/toronto-transit-commission/revenue-equipment-attendant/"
   },
   {
+    "from": "/tvo-labour-and-employee-relations-manager.html",
+    "to": "/jobs/ontario-educational-communications-authority-tvo/labour-and-employee-relations-manager/"
+  },
+  {
     "from": "/tvo-manager-major-gifts.html",
     "to": "/jobs/ontario-educational-communications-authority-tvo/manager-major-gifts/"
+  },
+  {
+    "from": "/wsiat-associate-director-business-solutions.html",
+    "to": "/jobs/workplace-safety-and-insurance-appeals-tribunal/associate-director-business-solutions/"
   }
 ]
